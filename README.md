@@ -1,4 +1,8 @@
-# 岁时记
+# Ever V1.0
+
+未完待续 · TO BE CONTINUED
+
+Ever 基于 [岁时记](https://github.com/Monagwd/suishi-ji) 改编。下方链接与截图展示 Monagwd 的原版。
 
 ![岁时记](docs/cover.jpg)
 
